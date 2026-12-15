@@ -31,4 +31,3 @@ def get_user(name, age):
 def notfound():
     return  {"message": "Resource Not Found"}
 
-
