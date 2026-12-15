@@ -30,3 +30,5 @@ def get_user(name, age):
 @app.get("/notfound", status_code=404) #http://127.0.0.1:8000/notfound
 def notfound():
     return  {"message": "Resource Not Found"}
+
+
